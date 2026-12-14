@@ -1579,7 +1579,7 @@ ul{
 /* start ourAwesome */
 .ourAwesome{
     margin-top: 130px;
-    background-image: url(..../images/WhatsApp\ Image\ 2026-11-29\ at\ 5.09.09\ PM.jpg);
+    background-image: url(../images/WhatsApp\ Image\ 2026-11-29\ at\ 5.09.09\ PM.jpg);
     padding: 30px;
 }
 .ourAwesome .containter .header{
@@ -1655,7 +1655,7 @@ ul{
     justify-content: center;
 }
 .discount .background{
-    background-image: url(..../images/WhatsApp\ Image\ 2026-11-30\ at\ 12.54.55\ PM.jpg);
+    background-image: url(../images/WhatsApp\ Image\ 2026-11-30\ at\ 12.54.55\ PM.jpg);
     background-size: cover;
     position: relative;
     color: white;
